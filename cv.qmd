@@ -167,9 +167,9 @@ format:
 
 = Working Papers
 
-+ Back, K., Crotty, K., and R. Dittmar, 2026, "Persistent and Migrating Momentum."
++ Back, K., Cocquemas, F., Ekren, I., and A. Lioui, 2026, "Optimal Transport and Informed Trading in Securities Markets," 3rd round at _Operations Research_.
 
-+ Back, K., Cocquemas, F., Ekren, I., and A. Lioui, 2026, "Optimal Transport and Informed Trading in Securities Markets," R&R at _Operations Research_.
++ Back, K., Crotty, K., and R. Dittmar, 2026, "Persistent and Migrating Momentum."
 
 + Back, K., Ober, A., and S. Pruitt, 2025, "The Virtue of Complexity in Simple Economic Models."
 
@@ -233,8 +233,7 @@ Hal Pedersen (Georgia State)
 
 = Teaching Awards
 
-#entry[Financial Management Association Innovation in Teaching Award #h(1fr) 2025]
-#entry[Financial Management Association Innovation in Teaching Award (with Kevin Crotty) #h(1fr) 2023]
+#entry[Financial Management Association Innovation in Teaching Award #h(1fr) 2023, 2025]
 #entry[Executive Masters in Manufacturing Management Reid Teaching Award, Olin School #h(1fr) 2001]
 #entry[Executive M.B.A. Reid Teaching Award, Olin School #h(1fr) 1999]
 #entry[Professional M.B.A. Reid Teaching Award, Olin School #h(1fr) 1998]
@@ -249,13 +248,13 @@ Hal Pedersen (Georgia State)
 = Awards and Honors
 
 #entry[Western Finance Association Keynote Speaker #h(1fr) 2024]
+#entry[Jones GSB Scholarship Excellence Award #h(1fr) 2013, 2019]
 #entry[Member, Foundation for the Advancement of Research in Financial Economics #h(1fr) 2018 --]
 #entry[Fellow of the Finance Theory Group #h(1fr) 2017 --]
 #entry[Nominated for AFA Board of Directors #h(1fr) 2016]
 #entry[Charles River Associates Prize for Best Paper in Corporate Finance, WFA #h(1fr) 2014 \
 #h(1em) _"Liquidity and Governance"_ (with Tao Li and Alexander Ljungqvist)]
 #entry[University of Kentucky Gatton School of Business Alumni Hall of Fame #h(1fr) 2013]
-#entry[Jones Graduate School of Business Scholarship Excellence Award #h(1fr) 2013, 2019]
 #entry[Mays Business School Outstanding Research Award #h(1fr) 2007]
 #entry[Kentucky Economic Association Distinguished Economist #h(1fr) 2000]
 #entry[Washington University Distinguished Faculty Member #h(1fr) 1999]
