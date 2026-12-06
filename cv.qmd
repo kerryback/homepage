@@ -91,8 +91,6 @@ format:
 
 = Books
 
-+ Back, K., Liu, H., and M. Loewenstein, 2025, #link("https://book.derivative-securities.org")[_Pricing and Hedging Derivative Securities_].
-
 + Back, K., 2016, _Asset Pricing and Portfolio Choice Theory_, Oxford University Press, 2nd ed.
 
 + Back, K., 2005, _A Course in Derivative Securities: Introduction to Theory and Computation_, Springer. Chinese translation by Shanghai People's Publishing House.
