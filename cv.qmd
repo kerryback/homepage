@@ -91,9 +91,9 @@ format:
 
 = Books
 
-+ Back, K., 2016, _Asset Pricing and Portfolio Choice Theory_, Oxford University Press, 2nd ed.
+- Back, K., 2016, _Asset Pricing and Portfolio Choice Theory_, Oxford University Press, 2nd ed.
 
-+ Back, K., 2005, _A Course in Derivative Securities: Introduction to Theory and Computation_, Springer. Chinese translation by Shanghai People's Publishing House.
+- Back, K., 2005, _A Course in Derivative Securities: Introduction to Theory and Computation_, Springer. Chinese translation by Shanghai People's Publishing House.
 
 = Refereed Articles
 
