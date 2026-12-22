@@ -97,9 +97,11 @@ format:
 
 = Refereed Articles
 
++ Back, K., Cocquemas, F., Ekren, I., and A. Lioui, forthcoming, "Optimal Transport and Informed Trading in Securities Markets," _Operations Research_.
+
 + Back, K., Çelebi, O., Kakhbod, A., and A. M. Reppen, forthcoming, "Segmented Trading Markets," _Theoretical Economics_.
 
-+ Back, K., Carlin, B., Kazempour, S. M., and C. Xie, forthcoming, "Discretionary Announcement Timing and Stock Returns," _Journal of Finance_.
++ Back, K., Carlin, B., Kazempour, S. M., and C. Xie, 2026, "Discretionary Announcement Timing and Stock Returns," _Journal of Finance_, *81*, 3845--3906.
 
 + Back, K., Crotty, K., and S. M. Kazempour, 2022, "Validity, Tightness, and Forecasting Power of Risk Premium Bounds," _Journal of Financial Economics_, *144*, 732--760.
 
@@ -164,8 +166,6 @@ format:
 + Back, K., 1986, "Continuity of the Fenchel Transform of Convex Functions," _Proceedings of the American Mathematical Society_, *97*, 661--667.
 
 = Working Papers
-
-+ Back, K., Cocquemas, F., Ekren, I., and A. Lioui, 2026, "Optimal Transport and Informed Trading in Securities Markets," 3rd round at _Operations Research_.
 
 + Back, K., Crotty, K., and R. Dittmar, 2026, "Persistent and Migrating Momentum."
 
