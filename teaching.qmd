@@ -7,9 +7,7 @@
 
 [MGMT 638](https://mgmt638.kerryback.com): Gen AI and Quantitative Finance<br>
 [MGMT 648](https://mgmt648.kerryback.com): Applied Finance<br>
-[MGMT 803](https://mgmt803.kerryback.com): Gen AI for Business<br>
-[MGMT 675 001](https://mgmt67501.kerryback.com): Agentic AI: Personal and Enterprise<br>
-[MGMT 675 002](https://mgmt67502.kerryback.com): Agentic AI: Personal and Enterprise
+[MGMT 803](https://mgmt803.kerryback.com): Gen AI for Business
 
 ### Master of Data Science
 
